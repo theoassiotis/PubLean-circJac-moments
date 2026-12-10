@@ -1,6 +1,6 @@
 module
 
-/-! Documentation modified for this distribution. Proposition-valued theorem statements. Definitions of propositions do not supply proofs. The construction and uniqueness of the Dixon–Anderson links are part of Theorem113. -/
+/-  Documentation modified for this distribution. Proposition-valued theorem statements. Definitions of propositions do not supply proofs. The construction and uniqueness of the Dixon–Anderson links are part of Theorem113. -/
 
 public import OrbitalBeta.Draft.Definitions
 

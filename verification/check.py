@@ -3,12 +3,22 @@ from pathlib import Path
 import argparse
 import hashlib
 import json
+import os
 import re
 import tomllib
 from lean_lex import spans, token_hash, self_test
 
 ROOT = Path(__file__).resolve().parents[1]
 AXIOMS = {'propext', 'Classical.choice', 'Quot.sound'}
+EXCLUDED_DIRECTORIES = {'.lake', '.git', '__pycache__'}
+
+
+def payload_paths():
+    """Enumerate distribution paths without entering dependency/build caches."""
+    for directory, directories, files in os.walk(ROOT, followlinks=False):
+        directories[:] = [name for name in directories if name not in EXCLUDED_DIRECTORIES]
+        for name in directories + files:
+            yield Path(directory) / name
 
 
 def load(path):
@@ -25,11 +35,11 @@ def validate():
         assert path.is_file() and not path.is_symlink(), name
         assert hashlib.sha256(path.read_bytes()).hexdigest() == digest, name
         expected[name] = digest
-    actual = {p.relative_to(ROOT).as_posix() for p in ROOT.rglob('*') if p.is_file()
-              and not any(part in {'.lake', '.git', '__pycache__'} for part in p.relative_to(ROOT).parts)}
+    payload = tuple(payload_paths())
+    actual = {p.relative_to(ROOT).as_posix() for p in payload if p.is_file()}
     assert actual == set(expected) | {'verification/files.sha256'}, sorted(actual ^ (set(expected) | {'verification/files.sha256'}))
     assert not (ROOT / '.github').exists()
-    assert not any(p.is_symlink() for p in ROOT.rglob('*'))
+    assert not any(p.is_symlink() for p in payload)
     contracts = load('verification/lean-sources.json')
     assert set(contracts) == {p for p in actual if p.endswith('.lean')}
     holes = []
@@ -59,7 +69,7 @@ def validate():
     missing = [(p, m) for p, m in imports if m not in modules and m.split('.')[0] not in public_prefixes]
     assert not missing, missing
     root_public = {e['name']: (e['url'], e['rev']) for e in load('lake-manifest.json')['packages'] if e['type'] == 'git'}
-    for path in ROOT.rglob('lake-manifest.json'):
+    for path in (p for p in payload if p.name == 'lake-manifest.json' and p.is_file()):
         for entry in json.loads(path.read_text())['packages']:
             if entry['type'] == 'git':
                 assert (entry['url'], entry['rev']) == root_public[entry['name']], (path, entry)
@@ -69,7 +79,7 @@ def validate():
                 assert entry['type'] == 'path'
                 folder = (path.parent / entry['dir']).resolve()
                 assert folder.is_relative_to(ROOT / 'vendor') and (folder / 'lakefile.toml').is_file(), (path, entry)
-    for path in ROOT.rglob('lakefile.toml'):
+    for path in (p for p in payload if p.name == 'lakefile.toml' and p.is_file()):
         config = tomllib.loads(path.read_text())
         for dep in config.get('require', []):
             if 'path' in dep:
@@ -99,7 +109,7 @@ def validate():
     for entry in load('verification/evidence/copies.json'):
         data = (ROOT / entry['copy']).read_bytes()
         assert hashlib.sha256(data).hexdigest() == entry['copy_sha256'], entry['copy']
-    for path in ROOT.rglob('*.md'):
+    for path in (p for p in payload if p.suffix == '.md' and p.is_file()):
         for link in re.findall(r'\]\(([^)]+)\)', path.read_text()):
             if '://' in link or link.startswith('#'):
                 continue
