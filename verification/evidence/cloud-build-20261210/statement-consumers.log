@@ -1,0 +1,6 @@
+'CircJacMoments.proposition2_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircJacMoments.proposition2_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircJacMoments.barnesNormalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircJacMoments.theorem1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircJacMoments.corollary1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircJacMoments.proposition5_1' depends on axioms: [propext, Classical.choice, Quot.sound]

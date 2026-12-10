@@ -1,0 +1,62 @@
+[
+  {
+    "file": "verification/evidence/cloud-build-20261210/dependency-setup.log",
+    "original_sha256": "378e4367856e84894a4b5bc7ef8b0b6f317b140674b1835429c32ec4c6f49192",
+    "copy_sha256": "2134c8ceffa79f5eecd48ad7587376639aad33fecc3dc23644e7e5b6d31ae1a7",
+    "redaction": "absolute checkout/toolchain prefixes replaced with placeholders"
+  },
+  {
+    "file": "verification/evidence/cloud-build-20261210/source-inventory.log",
+    "original_sha256": "2731fdd7c2d30c3193128f9c0a656a93fc37996925c1d53aedf86f41916232fb",
+    "copy_sha256": "a02b25f9968a4a8415c24583df69a0ec04c01a6bbf372806e103266046d6d59b",
+    "redaction": "absolute checkout/toolchain prefixes replaced with placeholders"
+  },
+  {
+    "file": "verification/evidence/cloud-build-20261210/library-build-initial.log",
+    "original_sha256": "4f6000a231ef2913b514f2a91d9f591ddeb2b89a1df8f79f6f736872c7559751",
+    "copy_sha256": "06ba2fc123ada6504cb3dce08acf6bf7f6d03d5368d08b50825d477bbf67821e",
+    "redaction": "absolute checkout/toolchain prefixes replaced with placeholders"
+  },
+  {
+    "file": "verification/evidence/cloud-build-20261210/library-build.log",
+    "original_sha256": "3da0adce9231ee4b227ab130a3f12d9a5a5da8b8a04a122dcfcdd695660f9168",
+    "copy_sha256": "3da0adce9231ee4b227ab130a3f12d9a5a5da8b8a04a122dcfcdd695660f9168",
+    "redaction": "none"
+  },
+  {
+    "file": "verification/evidence/cloud-build-20261210/source-inventory-final.log",
+    "original_sha256": "35f996636e3d80d5a14810abafcad9a943555a104b4de6a13689a9e854c976d2",
+    "copy_sha256": "35f996636e3d80d5a14810abafcad9a943555a104b4de6a13689a9e854c976d2",
+    "redaction": "none"
+  },
+  {
+    "file": "verification/evidence/cloud-build-20261210/solution-build.log",
+    "original_sha256": "b74af3a5669ecb08c072b314dceb059c7fed4dd51c748b02aa9306a8f163337a",
+    "copy_sha256": "b74af3a5669ecb08c072b314dceb059c7fed4dd51c748b02aa9306a8f163337a",
+    "redaction": "none"
+  },
+  {
+    "file": "verification/evidence/cloud-build-20261210/statement-consumers.log",
+    "original_sha256": "3a5e8db917773993ba44ed00459fdebe1c268e8f0940e53c20282b360f6fe779",
+    "copy_sha256": "3a5e8db917773993ba44ed00459fdebe1c268e8f0940e53c20282b360f6fe779",
+    "redaction": "none"
+  },
+  {
+    "file": "verification/evidence/cloud-build-20261210/correspondence-consumers.log",
+    "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "copy_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "redaction": "none"
+  },
+  {
+    "file": "verification/evidence/cloud-build-20261210/solution-axioms.log",
+    "original_sha256": "1566f481c643f392c74fd4be24e6a441f717b58bc8a3bd012c5a60af8bd5d26e",
+    "copy_sha256": "1566f481c643f392c74fd4be24e6a441f717b58bc8a3bd012c5a60af8bd5d26e",
+    "redaction": "none"
+  },
+  {
+    "file": "verification/evidence/cloud-build-20261210/axiom-policy.log",
+    "original_sha256": "431a295c15c652ee4c8ae0f388f95be8a489480b3d17e69018ba1a66f245845c",
+    "copy_sha256": "431a295c15c652ee4c8ae0f388f95be8a489480b3d17e69018ba1a66f245845c",
+    "redaction": "none"
+  }
+]

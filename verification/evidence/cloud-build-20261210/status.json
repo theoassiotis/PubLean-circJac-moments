@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-10",
+  "fresh_checkout_source_commit": "e8f0681ddb70d6c90433d44f7f54e2431b67af3e",
+  "packaging_repair_commit": "07f4e507a1b164ad0cf9f36e1f51d48aa2c4e259",
+  "platform": "Linux x86_64",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "lean_num_threads": 2,
+  "public_dependency_caches_only": true,
+  "initial_receiving_or_companion_build_artifacts": 0,
+  "compilation_inputs_sha256": "b94a08bb1f5d69caa1f5510baa79e63fcd46e89e24f909d8d37a8605a11106e8",
+  "compilation_input_files": 802,
+  "all_executable_mathematical_tokens_identical_to_reviewed_source": true,
+  "build_configurations_and_pins_identical_to_reviewed_source": true,
+  "lean_comment_delimiter_repairs": [
+    "vendor/orbitalBetaRandomEntireCompat/OrbitalBeta/Draft/Statements.lean"
+  ],
+  "mathematical_source_contract_sha256": "32da7052529d73393b5cb59a746bbdc1131b6013c4df15c8b726295c73b88341",
+  "source_contract_file_sha256": "0bb1c75a4e520c9e1273b24da1d9ce7e4c24a183fce8727f0597c9c39f2addc0",
+  "statement_contract_file_sha256": "a4c857e528351cab02659acec4d1a2b3505c34e41c762a0c5d87ec7cfd75fa81",
+  "checker_sha256": "778567a8854e53a9b66bc43d330788c3e86ceaf20becd11a4198ed674ee1c821",
+  "historical_input_and_configuration_bindings_match": true,
+  "dependency_setup": {
+    "command": [
+      "lake",
+      "env",
+      "printenv",
+      "LEAN_PATH"
+    ],
+    "source_commit": "e8f0681ddb70d6c90433d44f7f54e2431b67af3e",
+    "started_utc": "2026-12-10T12:43:16.908022+00:00",
+    "elapsed_seconds": 33.946,
+    "exit_status": 0,
+    "lean_num_threads": 2
+  },
+  "initial_source_inventory_attempt": {
+    "command": [
+      "python3",
+      "-B",
+      "verification/check.py"
+    ],
+    "source_commit": "e8f0681ddb70d6c90433d44f7f54e2431b67af3e",
+    "started_utc": "2026-12-10T12:45:21.338337+00:00",
+    "elapsed_seconds": 6.596,
+    "exit_status": 1,
+    "lean_num_threads": 2
+  },
+  "initial_library_build_attempt": {
+    "command": [
+      "lake",
+      "--no-cache",
+      "build"
+    ],
+    "source_commit": "e8f0681ddb70d6c90433d44f7f54e2431b67af3e",
+    "started_utc": "2026-12-10T12:46:07.199522+00:00",
+    "elapsed_seconds": 1044.667,
+    "exit_status": 1,
+    "lean_num_threads": 2
+  },
+  "completed_stages": [
+    {
+      "command": [
+        "lake",
+        "--no-cache",
+        "build"
+      ],
+      "source_commit": "07f4e507a1b164ad0cf9f36e1f51d48aa2c4e259",
+      "source_status_at_start": [],
+      "started_utc": "2026-12-10T13:03:59.932868+00:00",
+      "elapsed_seconds": 132.649,
+      "exit_status": 0,
+      "lean_num_threads": 2,
+      "stage": "library-build"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "verification/check.py"
+      ],
+      "source_commit": "07f4e507a1b164ad0cf9f36e1f51d48aa2c4e259",
+      "source_status_at_start": [],
+      "started_utc": "2026-12-10T13:04:16.663884+00:00",
+      "elapsed_seconds": 7.638,
+      "exit_status": 0,
+      "lean_num_threads": 2,
+      "stage": "source-inventory-final"
+    },
+    {
+      "command": [
+        "lake",
+        "--no-cache",
+        "build",
+        "Solution"
+      ],
+      "source_commit": "07f4e507a1b164ad0cf9f36e1f51d48aa2c4e259",
+      "source_status_at_start": [],
+      "started_utc": "2026-12-10T13:06:22.637898+00:00",
+      "elapsed_seconds": 7.257,
+      "exit_status": 0,
+      "lean_num_threads": 2,
+      "stage": "solution-build"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "verification/Check.lean"
+      ],
+      "source_commit": "07f4e507a1b164ad0cf9f36e1f51d48aa2c4e259",
+      "source_status_at_start": [],
+      "started_utc": "2026-12-10T13:06:29.963159+00:00",
+      "elapsed_seconds": 6.157,
+      "exit_status": 0,
+      "lean_num_threads": 2,
+      "stage": "statement-consumers"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "verification/CorrespondenceChecks.lean"
+      ],
+      "source_commit": "07f4e507a1b164ad0cf9f36e1f51d48aa2c4e259",
+      "source_status_at_start": [],
+      "started_utc": "2026-12-10T13:06:36.182385+00:00",
+      "elapsed_seconds": 4.572,
+      "exit_status": 0,
+      "lean_num_threads": 2,
+      "stage": "correspondence-consumers"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DautoImplicit=false",
+        "comparators/Axioms.lean"
+      ],
+      "source_commit": "07f4e507a1b164ad0cf9f36e1f51d48aa2c4e259",
+      "source_status_at_start": [],
+      "started_utc": "2026-12-10T13:06:40.799066+00:00",
+      "elapsed_seconds": 3.113,
+      "exit_status": 0,
+      "lean_num_threads": 2,
+      "stage": "solution-axioms"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "verification/check.py",
+        "--axiom-log",
+        ".lake/verification/axioms.log"
+      ],
+      "source_commit": "07f4e507a1b164ad0cf9f36e1f51d48aa2c4e259",
+      "source_status_at_start": [],
+      "started_utc": "2026-12-10T13:07:05.602158+00:00",
+      "elapsed_seconds": 4.747,
+      "exit_status": 0,
+      "lean_num_threads": 2,
+      "stage": "axiom-policy"
+    }
+  ],
+  "unrun": [
+    "Comparator",
+    "Lean4Lean",
+    "standalone proof export",
+    "independent kernel replay"
+  ],
+  "scope": "Fresh compilation of the packaged library and required bundled companions, solution build, existing exact-type and correspondence consumers, and seven solution axiom reports. Compilation does not establish mathematical correspondence to the paper."
+}

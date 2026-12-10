@@ -1,0 +1,7 @@
+'CircJacComparator.proposition2_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircJacComparator.proposition2_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircJacComparator.barnesNormalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircJacComparator.theorem1_1Convergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircJacComparator.theorem1_1EvenMoments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircJacComparator.corollary1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CircJacComparator.proposition5_1' depends on axioms: [propext, Classical.choice, Quot.sound]

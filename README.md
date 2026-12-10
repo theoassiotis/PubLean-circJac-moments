@@ -21,7 +21,7 @@ The last command builds the library and solution module and runs the recorded st
 
 The independent option repeats Proposition 2.2 with the bundled Lean4Lean checker in addition to Lean's kernel. All seven statements are checked by the four primary configurations. Required companion sources are bundled. Only pinned public dependencies need to be downloaded. See [DEPENDENCIES.md](DEPENDENCIES.md) and [VERIFICATION.md](VERIFICATION.md).
 
-[VERIFICATION_REPORT.md](VERIFICATION_REPORT.md) records historical checks and the lightweight checks of this source package. A fresh build of the packaged source is not recorded there.
+[VERIFICATION_REPORT.md](VERIFICATION_REPORT.md) records the clean Cloud build, statement and axiom checks, source-package checks, and the separate historical Comparator and kernel evidence.
 
 ## Licence
 

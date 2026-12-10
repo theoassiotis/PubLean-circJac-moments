@@ -1,0 +1,32 @@
+[
+  {
+    "scenario": "payload accepts excluded dependency cache contents",
+    "exit_status": 0,
+    "expected_pass": true,
+    "expectation_met": true
+  },
+  {
+    "scenario": "payload rejects an owned directory symlink",
+    "exit_status": 1,
+    "expected_pass": false,
+    "expectation_met": true
+  },
+  {
+    "scenario": "payload rejects an unlisted owned file",
+    "exit_status": 1,
+    "expected_pass": false,
+    "expectation_met": true
+  },
+  {
+    "scenario": "payload rejects a missing declared Lean file",
+    "exit_status": 1,
+    "expected_pass": false,
+    "expectation_met": true
+  },
+  {
+    "scenario": "restored payload passes",
+    "exit_status": 0,
+    "expected_pass": true,
+    "expectation_met": true
+  }
+]
