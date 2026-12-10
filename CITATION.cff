@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the paper when using this formalisation."
+title: "Convergence and an explicit formula for the joint moments of the Circular Jacobi β-Ensemble characteristic polynomial — Lean formalisation"
+type: software
+license: Apache-2.0
+authors:
+  - family-names: Assiotis
+    given-names: Theodoros
+references:
+  - type: article
+    title: "Convergence and an explicit formula for the joint moments of the Circular Jacobi β-Ensemble characteristic polynomial"
+    url: "https://arxiv.org/abs/2110.05406v2"
+    year: 2022
+    authors:
+      - family-names: Assiotis
+        given-names: Theodoros
+      - family-names: Gunes
+        given-names: Mustafa Alper
+      - family-names: Soor
+        given-names: Arun

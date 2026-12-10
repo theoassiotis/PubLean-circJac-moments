@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "date": "2026-12-06",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "status": "historical evidence, preserved executable sources, relocated checks and vendored dependency resolution not freshly built",
+  "mathematical_source_contracts": "verification/lean-sources.json",
+  "inputs": [
+    {
+      "historical_file": "Challenge.lean",
+      "historical_byte_sha256": "7216e2b3e22f51d3b71190d7e1d05122cbc54ea23e69cd0a281906c904daecfa",
+      "packaged_file": "comparators/Challenge.lean",
+      "packaged_executable_token_sha256": "2885a695e8b19d4bfa517236d07747e35d243c92c00074e841a9a42f188f0a4c"
+    },
+    {
+      "historical_file": "Solution.lean",
+      "historical_byte_sha256": "b57080c576e38c785cbe3e8c0c85a3954b53218cb1a4ddb91248ad2c84b93d98",
+      "packaged_file": "comparators/Solution.lean",
+      "packaged_executable_token_sha256": "0da21713e3ff46841143a178378788128ae1c86ba29549a124f727b763f70bbf"
+    },
+    {
+      "historical_file": "comparator/Axioms.lean",
+      "historical_byte_sha256": "58ec2ca273d05b4921d3e131420385fcf0f6890c41cdf063379c0c40c6c3562e",
+      "packaged_file": "comparators/Axioms.lean",
+      "packaged_executable_token_sha256": "99a0a3beae796d85c3373a8ae88059dddb7bbe6bf02a079227d5274d5bcbb06a"
+    }
+  ],
+  "configurations": [
+    {
+      "file": "comparators/cayley.json",
+      "sha256": "71a921da1e0f0cd4b88100fa3e1d3c9aa9e03820c6e8b9951cba6ede976c3118",
+      "historical_configuration": "identical JSON content"
+    },
+    {
+      "file": "comparators/normalization.json",
+      "sha256": "753eafd36b8bb540e7087dae65033c1dd57dfc52267529f94dd37fddca794c78",
+      "historical_configuration": "identical JSON content"
+    },
+    {
+      "file": "comparators/circular.json",
+      "sha256": "c17e61fedb349b262161102032a47b4630a257ed6e89a57caeb05b3aec1117a5",
+      "historical_configuration": "identical JSON content"
+    },
+    {
+      "file": "comparators/laguerre.json",
+      "sha256": "98ab7fd2168cbe866127ce5798758423297a2509c938326da7c271dcc221189b",
+      "historical_configuration": "identical JSON content"
+    },
+    {
+      "file": "comparators/cayley-lean4lean.json",
+      "sha256": "9d1b1c2b724f858eb0fba38292bfd17560605ac9ac600485b52d914903886fef",
+      "historical_configuration": "identical JSON content"
+    }
+  ],
+  "external_packages": [
+    {
+      "name": "mathlib",
+      "url": "https://github.com/leanprover-community/mathlib4.git",
+      "rev": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+    },
+    {
+      "name": "plausible",
+      "url": "https://github.com/leanprover-community/plausible",
+      "rev": "dfa4f38190d07c37e315953e08b90fe2d95b3c24"
+    },
+    {
+      "name": "LeanSearchClient",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "rev": "d6b4c7be5be75ec4917c873ac50c756dc1436372"
+    },
+    {
+      "name": "importGraph",
+      "url": "https://github.com/leanprover-community/import-graph",
+      "rev": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93"
+    },
+    {
+      "name": "proofwidgets",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "rev": "df72b022e558978a1c50264cfc4d7fec86fa8e04"
+    },
+    {
+      "name": "aesop",
+      "url": "https://github.com/leanprover-community/aesop",
+      "rev": "4a174c490d8707121c4a9290800489f105d85e07"
+    },
+    {
+      "name": "Qq",
+      "url": "https://github.com/leanprover-community/quote4",
+      "rev": "dce0ad79c486cb1fb504af04f953c3466b0c6db8"
+    },
+    {
+      "name": "batteries",
+      "url": "https://github.com/leanprover-community/batteries",
+      "rev": "66e469188fe07963e5cf666c7d4433f45b8131c5"
+    },
+    {
+      "name": "Cli",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "rev": "c24fe6078c630e89b489bffe59b3e20ac30d12c8"
+    }
+  ],
+  "bundled_mathematics": {
+    "orbitalBetaRandomEntireCompat": {
+      "path": "vendor/orbitalBetaRandomEntireCompat",
+      "source_modules": 357,
+      "executable_source_sha256": "58458e1446a29d09ecbadf890bd9c839cbce8420c0c18f01ef2ab533b065c82b"
+    },
+    "cbetae-moments": {
+      "path": "vendor/cbetae-moments",
+      "source_modules": 201,
+      "executable_source_sha256": "0619e566bf8758ed89da4f710b045b22c5a6e365ff7a29d01009f6b2fe1cf286"
+    },
+    "matrixBougerol": {
+      "path": "vendor/matrixBougerol",
+      "source_modules": 1,
+      "executable_source_sha256": "b242d1ce73c9cf2af94c96aa7a4f0a6943ee8222511c40ac2201bf809091cf2f"
+    },
+    "laguerrePilot": {
+      "path": "vendor/laguerrePilot",
+      "source_modules": 104,
+      "executable_source_sha256": "b5b3ca7cd09b7d7a61006ac2489b62220bbf72804121c64b212f9e92060351dd"
+    },
+    "cauchyMoments": {
+      "path": "vendor/cauchyMoments",
+      "source_modules": 14,
+      "executable_source_sha256": "7ea825a4c6623e9991f577d6f777227369e17454c54ee5d102145399e3c8f1d7"
+    }
+  }
+}

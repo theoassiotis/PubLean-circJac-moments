@@ -1,0 +1,11 @@
+Resolving dependencies
+Building Challenge
+⚠ [2878/2879] Replayed Challenge
+Build completed successfully (2879 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, CircJacComparator.proposition2_3, CircJacComparator.barnesNormalization, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (4871 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, CircJacComparator.proposition2_3, CircJacComparator.barnesNormalization, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

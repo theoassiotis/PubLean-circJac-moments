@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "statements": [
+    {
+      "declaration": "CircJacComparator.proposition2_2",
+      "signature": "theorem proposition2_2 :\n  ∀ (N : ℕ) (β : ℝ) (δ : ℂ) (s h : ℝ),\n    0 < N → 0 < β → -(1 / 2 : ℝ) < δ.re → -(1 / 2 : ℝ) < s + δ.re →\n    -(1 / 2 : ℝ) < h → h < s + δ.re + 1 / 2 →\n    Integrable (jointObservable s h) (circularJacobiLaw N β δ) ∧\n    Integrable (fun x => absPower (2 * h) (trace x))\n      (huaPickrellLaw N β ((s : ℂ) + δ)) ∧\n    jointMoment N β δ s h =\n      jointMoment N β δ s 0 * (2 : ℝ) ^ (-2 * h) *\n        huaPickrellMoment N β ((s : ℂ) + δ) (2 * h)",
+      "signature_token_sha256": "baa8eb191095ac85dd0a431a3043427c8e75ad2b951fe6828cf0e1457e29a313",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "CircJacComparator.proposition2_3",
+      "signature": "theorem proposition2_3 :\n  ∀ (β : ℝ) (δ : ℂ) (s : ℝ), 0 < β → -(1 / 3 : ℝ) < δ.re →\n    -(1 / 3 : ℝ) < s → -(1 / 2 : ℝ) < s + δ.re →\n    Summable (fun j : ℕ =>\n      morrisLogIncrement β δ s j - normalizationExponent β δ s / ((j : ℝ) + 1)) ∧\n    Tendsto (fun N : ℕ => jointMoment N β δ s 0 / (N : ℝ) ^ normalizationExponent β δ s)\n      atTop (𝓝 (normalizationConstant β δ s))",
+      "signature_token_sha256": "23dc404750c8bc5e5c8e499164ea70dd1969d27dea52339eba9342dd891d5f10",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "CircJacComparator.barnesNormalization",
+      "signature": "theorem barnesNormalization :\n  ∀ (β : ℝ) (δ : ℂ) (s : ℝ), 0 < β → -(1 / 3 : ℝ) < δ.re →\n    -(1 / 3 : ℝ) < s → -(1 / 2 : ℝ) < s + δ.re →\n    let a := 1 + δ - (β : ℂ) / 2\n    let b := 1 + (starRingEnd ℂ) δ - (β : ℂ) / 2\n    let c := 1 + δ + (starRingEnd ℂ) δ - (β : ℂ) / 2\n    normalizationConstant β δ s =\n      Real.exp (upsilon β a + upsilon β b - upsilon β c -\n        upsilon β (a + s) - upsilon β (b + s) + upsilon β (c + 2 * s)).re",
+      "signature_token_sha256": "5e5b75a42ef5a49b178a53d0340b213dae37f405ca2b7c8c78c755a662312f55",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "CircJacComparator.theorem1_1Convergence",
+      "signature": "theorem theorem1_1Convergence :\n  ∀ β : ℝ, 0 < β →\n    ∃ X : ℂ → ProbabilityMeasure ℝ,\n      (∀ τ : ℂ, -(1 / 2 : ℝ) < τ.re → IsHuaPickrellLimit β τ (X τ)) ∧\n      (∀ τ : ℝ, -(1 / 2 : ℝ) < τ →\n        Measure.map (fun x : ℝ => -x) (X τ : Measure ℝ) = (X τ : Measure ℝ)) ∧\n      ∀ (s h : ℝ) (δ : ℂ), -(1 / 3 : ℝ) < δ.re → -(1 / 3 : ℝ) < s →\n        0 < s + δ.re → 0 ≤ h → h < s + δ.re + 1 / 2 →\n        Integrable (absPower (2 * h)) (X ((s : ℂ) + δ) : Measure ℝ) ∧\n        Tendsto (fun N => normalizedJointMoment N β δ s h)\n          atTop (𝓝 (circularLimit β δ s h (X ((s : ℂ) + δ))))",
+      "signature_token_sha256": "df13e5f103bdc72d0f32b1bcbcf15f934dd58fe7dc86ea86756c74c25d04ef1c",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "CircJacComparator.theorem1_1EvenMoments",
+      "signature": "theorem theorem1_1EvenMoments :\n  ∀ (β τ : ℝ) (h : ℕ) (μ : ProbabilityMeasure ℝ),\n    0 < β → (h : ℝ) - 1 / 2 < τ → IsHuaPickrellLimit β τ μ →\n    Integrable (fun x : ℝ => x ^ (2 * h)) (μ : Measure ℝ) ∧\n    (∫ x : ℝ, x ^ (2 * h) ∂(μ : Measure ℝ)) = evenMomentFormula β τ h",
+      "signature_token_sha256": "6575640d86d2abccd9a9f5f0fc584a851c12825af47a85c7ec2c5c4b88e9c4f2",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "CircJacComparator.corollary1_2",
+      "signature": "theorem corollary1_2 :\n  ∀ (β δ s h : ℝ),\n    0 < β → -(1 / 3 : ℝ) < δ → -(1 / 3 : ℝ) < s → 1 / 2 < s + δ →\n    0 ≤ h → h < s + δ + 1 / 2 →\n    ∃ μ : ProbabilityMeasure ℝ, IsHuaPickrellLimit β ((s + δ : ℝ) : ℂ) μ ∧\n      0 < circularLimit β δ s h μ ∧\n      Tendsto (fun N => normalizedJointMoment N β δ s h)\n        atTop (𝓝 (circularLimit β δ s h μ))",
+      "signature_token_sha256": "8d761376656faa5790fce84b06d4c3b43e731daaee8534acf1bc7e4ef1748857",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "CircJacComparator.proposition5_1",
+      "signature": "theorem proposition5_1 :\n  ∀ β : ℝ, 0 < β →\n    ∃ Y : ℝ → ProbabilityMeasure ℝ,\n      (∀ ν : ℝ, -1 < ν → IsLaguerreLimit β ν (Y ν) ∧\n        ∀ᵐ x ∂(Y ν : Measure ℝ), 0 ≤ x) ∧\n      (∀ ν r : ℝ, 0 < ν → 0 ≤ r → r < ν + 1 →\n        Integrable (fun x : ℝ => x ^ r) (Y ν : Measure ℝ) ∧\n        Tendsto (fun N : ℕ => laguerreMoment N β ν r / (N : ℝ) ^ r)\n          atTop (𝓝 (∫ x : ℝ, x ^ r ∂(Y ν : Measure ℝ)))) ∧\n      ∀ (ν : ℝ) (r : ℕ), (r : ℝ) - 1 < ν →\n        Integrable (fun x : ℝ => x ^ r) (Y ν : Measure ℝ) ∧\n        (∫ x : ℝ, x ^ r ∂(Y ν : Measure ℝ)) = laguerreLimitFormula β ν r",
+      "signature_token_sha256": "acad7bd2301903ce13b5c7774ed336068186422549d1eb34dce6a6f7e0c42e80",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    }
+  ],
+  "defining_sources": [
+    "CircJacMoments/Characteristic.lean",
+    "CircJacMoments/Ensembles.lean",
+    "CircJacMoments/Targets.lean"
+  ]
+}

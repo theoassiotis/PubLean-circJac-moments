@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CircJacComparator.theorem1_1Convergence",
+    "CircJacComparator.theorem1_1EvenMoments",
+    "CircJacComparator.corollary1_2"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

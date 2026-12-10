@@ -1,0 +1,10 @@
+check	exit_status
+production-placeholders	0
+project-build	0
+solution-build	0
+solution-axioms	0
+comparator-cayley	1
+comparator-normalization	1
+comparator-circular	1
+comparator-laguerre	1
+comparator-cayley-lean4lean	1
